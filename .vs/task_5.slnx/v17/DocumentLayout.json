@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Modules3KURS\\laba5modules\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|g:\\modules3kurs\\laba5modules\\systems\\localfilesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|solutionrelative:systems\\localfilesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|g:\\modules3kurs\\laba5modules\\systems\\cloudstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|solutionrelative:systems\\cloudstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|g:\\modules3kurs\\laba5modules\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|g:\\modules3kurs\\laba5modules\\filemanagerfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|solutionrelative:filemanagerfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|g:\\modules3kurs\\laba5modules\\adapters\\localstorageadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|solutionrelative:adapters\\localstorageadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|g:\\modules3kurs\\laba5modules\\adapters\\istorageadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|solutionrelative:adapters\\istorageadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|g:\\modules3kurs\\laba5modules\\composite\\folder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|solutionrelative:composite\\folder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|g:\\modules3kurs\\laba5modules\\composite\\fileitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|solutionrelative:composite\\fileitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|g:\\modules3kurs\\laba5modules\\composite\\filesystemitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CC78359-71D2-56B0-5CFD-4B91BD24883E}|task_5.csproj|solutionrelative:composite\\filesystemitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\Modules3KURS\\laba5modules\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "G:\\Modules3KURS\\laba5modules\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:49:26.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FileManagerFacade.cs",
+              "DocumentMoniker": "G:\\Modules3KURS\\laba5modules\\FileManagerFacade.cs",
+              "RelativeDocumentMoniker": "FileManagerFacade.cs",
+              "ToolTip": "G:\\Modules3KURS\\laba5modules\\FileManagerFacade.cs",
+              "RelativeToolTip": "FileManagerFacade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:26:40.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LocalFileSystem.cs",
+              "DocumentMoniker": "G:\\Modules3KURS\\laba5modules\\Systems\\LocalFileSystem.cs",
+              "RelativeDocumentMoniker": "Systems\\LocalFileSystem.cs",
+              "ToolTip": "G:\\Modules3KURS\\laba5modules\\Systems\\LocalFileSystem.cs",
+              "RelativeToolTip": "Systems\\LocalFileSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:42:01.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CloudStorage.cs",
+              "DocumentMoniker": "G:\\Modules3KURS\\laba5modules\\Systems\\CloudStorage.cs",
+              "RelativeDocumentMoniker": "Systems\\CloudStorage.cs",
+              "ToolTip": "G:\\Modules3KURS\\laba5modules\\Systems\\CloudStorage.cs",
+              "RelativeToolTip": "Systems\\CloudStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:41:56.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LocalStorageAdapter.cs",
+              "DocumentMoniker": "G:\\Modules3KURS\\laba5modules\\Adapters\\LocalStorageAdapter.cs",
+              "RelativeDocumentMoniker": "Adapters\\LocalStorageAdapter.cs",
+              "ToolTip": "G:\\Modules3KURS\\laba5modules\\Adapters\\LocalStorageAdapter.cs",
+              "RelativeToolTip": "Adapters\\LocalStorageAdapter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:39:49.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IStorageAdapter.cs",
+              "DocumentMoniker": "G:\\Modules3KURS\\laba5modules\\Adapters\\IStorageAdapter.cs",
+              "RelativeDocumentMoniker": "Adapters\\IStorageAdapter.cs",
+              "ToolTip": "G:\\Modules3KURS\\laba5modules\\Adapters\\IStorageAdapter.cs",
+              "RelativeToolTip": "Adapters\\IStorageAdapter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:39:22.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Folder.cs",
+              "DocumentMoniker": "G:\\Modules3KURS\\laba5modules\\Composite\\Folder.cs",
+              "RelativeDocumentMoniker": "Composite\\Folder.cs",
+              "ToolTip": "G:\\Modules3KURS\\laba5modules\\Composite\\Folder.cs",
+              "RelativeToolTip": "Composite\\Folder.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwCkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:38:46.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FileSystemItem.cs",
+              "DocumentMoniker": "G:\\Modules3KURS\\laba5modules\\Composite\\FileSystemItem.cs",
+              "RelativeDocumentMoniker": "Composite\\FileSystemItem.cs",
+              "ToolTip": "G:\\Modules3KURS\\laba5modules\\Composite\\FileSystemItem.cs",
+              "RelativeToolTip": "Composite\\FileSystemItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:35:57.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FileItem.cs",
+              "DocumentMoniker": "G:\\Modules3KURS\\laba5modules\\Composite\\FileItem.cs",
+              "RelativeDocumentMoniker": "Composite\\FileItem.cs",
+              "ToolTip": "G:\\Modules3KURS\\laba5modules\\Composite\\FileItem.cs",
+              "RelativeToolTip": "Composite\\FileItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:35:56.242Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
