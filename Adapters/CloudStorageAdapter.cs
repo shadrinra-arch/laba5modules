@@ -19,9 +19,9 @@ namespace task_5.Adapters
             return _cloud.FetchObjects(path);
         }
 
-        public void ReadFile(string path)
+        public string ReadFile(string path)
         {
-            _cloud.Download(path);
+            return _cloud.Download(path);
         }
 
         public void WriteFile(string path, string content)
@@ -33,5 +33,9 @@ namespace task_5.Adapters
         {
             _cloud.RemoveObject(path);
         }
+    }
+    public interface IForAdapter
+    {
+        string SomeFunction(string path);
     }
 }

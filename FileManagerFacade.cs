@@ -16,12 +16,12 @@ namespace task_5
             _cloud = cloud;
         }
 
-        public void Backup(string localFile)
+        public void Backup(FileSystemItem fileComponent)
         {
             Console.WriteLine("Создаю резервное копирование...");
 
-            _local.ReadFile(localFile);
-            _cloud.WriteFile(localFile, "data");
+            fileComponent.Read();  // Вызов метода, который скрывает иерархию
+            _cloud.WriteFile(fileComponent.Name, "data");
 
             Console.WriteLine("Резервное копирование завершено");
         }
@@ -30,14 +30,32 @@ namespace task_5
         {
             Console.WriteLine("Начало синхронизации");
 
-            var localFiles = _local.ListFiles(path);
+            // Например, получаем компонент (файл или группу) по пути
+            FileSystemItem component = GetComponentByPath(path);
 
-            foreach (var file in localFiles)
+            component.Read();
+
+            // Для каждого файла или группы
+            if (component is Folder group)
             {
-                _cloud.WriteFile(file, "data");
+                foreach (var child in group.GetChildren())
+                {
+                    _cloud.WriteFile(child.Name, "data");
+                }
+            }
+            else
+            {
+                _cloud.WriteFile(component.Name, "data");
             }
 
             Console.WriteLine("Конец синхронизации");
+        }
+
+        private FileSystemItem GetComponentByPath(string path)
+        {
+            // Реализуйте метод поиска компонента по пути
+            // Например, можете возвращать конкретный файл или группу
+            throw new NotImplementedException();
         }
     }
 }

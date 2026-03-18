@@ -19,9 +19,9 @@ namespace task_5.Adapters
             return _local.GetFiles(path);
         }
 
-        public void ReadFile(string path)
+        public string ReadFile(string path)
         {
-            _local.Open(path);
+            return _local.Open(path);
         }
 
         public void WriteFile(string path, string content)
@@ -33,5 +33,9 @@ namespace task_5.Adapters
         {
             _local.Remove(path);
         }
+    }
+    public interface IForAdapter2 : IAdaptingInterface
+    {
+        string SomeOtheOtherFunction(string path);
     }
 }
